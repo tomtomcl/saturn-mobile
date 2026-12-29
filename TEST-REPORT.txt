@@ -1,0 +1,29 @@
+SATURN MOBILE 0.1 — PORTABLE VERIFICATION
+Compiled and executed 21 C++ test checks on Linux. The original engine/state sources are unchanged. iOS SDK and signed device execution were unavailable.
+PASS: All 111 desktop Saturn presets decode without modification
+PASS: One/two/four bar length is adjustable for empty projects
+PASS: Live root builds an audible chord during recording
+PASS: Held chord quality edit captures common pitches and changed thirds as four MIDI notes
+PASS: Expanded chord note lengths and live minor-third replacement are correct at 480 PPQ
+PASS: Overdub into independent second track preserves first clip
+PASS: Step sequencing builds chords on both additional tracks
+PASS: Tapping an occupied step removes its events
+PASS: Four-track playback loops at exact bar boundary and renders finite audio
+PASS: All track mutes yield silence
+PASS: Solo still plays selected track
+PASS: Stop closes transport and recording before export
+PASS: Mobile session serialization round trips
+PASS: All clips, loop length, synth state, and mixer flags preserved
+PASS: Truncated project safely rejected
+PASS: Type 1 MIDI includes tempo plus four editable track chunks
+PASS: Individual MIDI exports are Type 0 for easy DAW import
+PASS: All 130 exact desktop synth parameters retain lesson text
+PASS: Offline WAV mix and individual stems rendered
+PASS: Single-file ZIP for sending all tracks to Mac created
+PASS: Notes crossing a loop boundary retain duration in project
+21 portable studio checks passed.
+PASS: ZIP archive integrity (unzip -t); 15 entries with four independent .mid/.saturn/.wav files, combined MIDI, mix and session.
+PASS: all five tested WAVs are non-silent stereo 44.1 kHz PCM16.
+PASS: all 130 parameter IDs appear once across mobile engine pages.
+PASS: Info.plist parses, declares landscape in both directions, and scene lifecycle.
+PENDING: native Xcode compilation, simulator UI, audio route/latency/CPU, actual multitouch and CoreMIDI on iPhone.

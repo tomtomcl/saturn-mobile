@@ -1,0 +1,23 @@
+SATURN / GRAVITY / 12 original synth bass patches
+Requires Saturn 0.1.6 or later. The original 30 After Hours presets still work.
+Play A2 (MIDI 45 / 110 Hz) for a 55 Hz octave-down sub. Try C2-C3, then tune by ear.
+On a very low note, reduce or disable the sub oscillator if it goes below audible range.
+
+Demo order: each patch plays A2 for 3.16 s with release, followed by silence.
+01 Deep Pressure: stable clean sub with a hint of octave overtone. Depth off.
+02 Velvet 808: soft decaying sine and short upper transient. Depth off.
+03 Low Tide: slow half-note tremolo and round low end.
+04 Reese Satellite: beating detuned components and eighth-note cutoff wobble.
+05 Cobalt Wobble: deep eighth-note sine movement, filter and amplitude together.
+06 Rubber Planet: hollow odd harmonics and quarter-note triangular filter motion.
+07 Pulse Engine: eighth-note pulse gating with a stable sub.
+08 Gravity Triplet: eighth-note triplet triangular filter and amplitude motion.
+09 Acid Moon: bright sixteenth-note downward cutoff ramp.
+10 Neuro Drift: free-running 5.3 Hz motion and evolving harmonic peaks.
+11 Half Time Orbit: half-note motion with a warm, sustained sub layer.
+12 Quake Reactor: sixteenth-note pulse movement, harmonics and a little noise.
+
+All presets synthesize sound from oscillator parameters, no PCM recordings.
+The demo is generated through the tested VST2 binary at 120 BPM. It is dry mono
+and has not been bass boosted or normalized per preset. Listen on headphones
+or monitors that reproduce 30-100 Hz. Start with a modest monitoring level.

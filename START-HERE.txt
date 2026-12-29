@@ -1,0 +1,54 @@
+SATURN MOBILE — PRIVATE / ZERO-COST BUILD
+This is the native iPhone source project, now with a one-click cloud build.
+It is not yet a compiled or signed iPhone app. The desktop synth is unchanged.
+
+1. Log in to your existing Deep Dig GitHub account. Go to:
+   https://github.com/new
+   Create a NEW repository named saturn-mobile, select PRIVATE, leave README,
+   .gitignore and license unchecked. Do not reuse the Deep Dig repository.
+2. Before starting any Actions job, visit https://github.com/settings/billing
+   Check remaining included compute and artifact storage. Do not add a card.
+   If a payment method is already present, confirm an Actions budget of $0
+   with a hard stop before running anything. If the budget cannot be enforced,
+   or there is no included allowance remaining, stop. Do not start the job.
+   GitHub's standard Xcode runner consumes your account's included allowance.
+   Job times are limited to 20 minutes; artifacts expire after three days.
+   There are no automatic builds on upload or repeat commits.
+3. On the Mac, unzip this bundle, then open UPLOAD-TO-GITHUB.command.
+   If macOS refuses to open the script, open Terminal, type bash followed by
+   a space, drag UPLOAD-TO-GITHUB.command onto the Terminal window and press
+   Return. Paste the HTTPS URL of the NEW private repository when asked.
+   If GitHub authentication works from Deep Dig, it may already be cached.
+   Otherwise use a fine-grained personal access token with access only to
+   this repository and Contents and Workflows read/write permissions; enter
+   the token only in Git's password prompt. Never send it to anyone.
+   No force push, and no changes to any existing GitHub repository.
+   If an upload fails, keep the error; stop and ask for help.
+4. Open your new repository -> Actions -> Build Saturn iPhone -> Run workflow
+   (main branch). Approve enabling Actions if necessary. Run only once.
+   This compiles the ARM64 device app using Xcode, runs the portable C++
+   tests and packages a real IPA without Apple developer credentials.
+5. If the run is green, download the Saturn-Mobile-iPhone artifact from
+   its Summary page and unzip it. Inside is Saturn-Mobile-0.1-unsigned.ipa.
+   If a run fails, send us the build error/log, not GitHub or Apple secrets.
+6. Install AltStore Classic with your Mac: https://altstore.io/
+   Guide: https://faq.altstore.io/altstore-classic/how-to-install-altstore-macos
+   Use your free Apple Account (only in the local tool, never in chat).
+   On the iPhone open AltStore Classic -> My Apps -> + and select the IPA.
+   This signs the app locally and is not an App Store/TestFlight installation.
+   Follow the tool's instructions for trusting the profile and Developer Mode.
+   Your iOS 27.2.1 compatibility must be tested; we have not verified it yet.
+   Refresh within seven days using AltServer on your Mac, preferably over
+   your home Wi-Fi. If signing fails, stop and keep the error.
+7. Test playback, recording, export, reopen, and offline performance before
+   relying on Saturn for an important session. Keep copies of exported jams.
+
+GitHub budget reference:
+https://docs.github.com/en/billing/how-tos/set-up-budgets
+Without a valid payment method, usage stops on exhaustion of included quota:
+https://docs.github.com/en/billing/concepts/product-billing/github-actions
+AltStore instructions:
+https://faq.altstore.io/altstore-classic/your-altstore
+
+The app's DSP, multitrack implementation, presets and user interface have
+not been changed. See README.txt for the original project and feature limits.

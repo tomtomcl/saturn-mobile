@@ -1,0 +1,26 @@
+SATURN / DAYDREAM - VOLUME 06
+16 original sounds inspired by the documented instrumentation and production
+character of quickly, quickly's Over Skies and Vol. 1. These are not album
+transcriptions or audio-matched recreations. No original recordings are embedded.
+
+01 Window Tines - soft electric piano with slight drift and chorus.
+02 Felt in the Rain - darker, gentler electric keys with a long resonance.
+03 Reed Sketch - bright, warm reed-style attack and light drive.
+04 Underwater Keys - dark FM keys with a modulated upper layer.
+05 Glass Marbles - decaying FM mallets and subtle delay.
+06 Bedroom Poly - two detuned saws, low triangle, gentle saturation.
+07 Soft Focus - pulse/triangle mix, PWM, slow tuning motion.
+08 Afterimage Organ - layered sine drawbar-like tone, tremolo and pan.
+09 Paper Kite - round triangle lead, light vibrato and delay.
+10 Sunday Whistle - soft sine FM lead with vibrato.
+11 Honey Sub - protected sine sub and warm rounded triangle.
+12 Pocket Bass - short pulse bass with filter envelope.
+13 Blue Hour - slow analogue pad, drift and filter movement.
+14 Tape Garden - detuned PWM pad with pitch variation.
+15 Dust Between Notes - soft layered tone and synthesised noise texture.
+16 Floating Home - evolving FM pad with chorus and reverb.
+
+Use CHORD > Normal and HARMONY FEEL > Soulful or Dreamlike for exploration.
+Hold an arrow while playing the laptop piano keys. Release the arrow to play
+ordinary notes. For chord bass sounds, use a separate low instrument in Maschine.
+All patches are editable synthesiser state, not samples.
