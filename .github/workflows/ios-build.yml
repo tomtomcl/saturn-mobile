@@ -30,11 +30,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          xcodebuild -project SaturnMobile.xcodeproj -scheme 'Saturn Mobile' \
-            -configuration Release -destination 'generic/platform=iOS' \
-            -derivedDataPath build/device CODE_SIGNING_ALLOWED=NO \
-            CODE_SIGNING_REQUIRED=NO ONLY_ACTIVE_ARCH=NO ARCHS=arm64 OTHER_LDFLAGS='$(inherited) -framework QuartzCore' \ \
-            build 2>&1 | tee output/device-build.txt
+                    xcodebuild -project SaturnMobile.xcodeproj -scheme 'Saturn Mobile' -configuration Release -destination 'generic/platform=iOS' -derivedDataPath build/device CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO ONLY_ACTIVE_ARCH=NO ARCHS=arm64 OTHER_LDFLAGS='$(inherited) -framework QuartzCore' build 2>&1 | tee output/device-build.txt
       - name: Validate and package unsigned IPA for local signing
         shell: bash
         run: |
